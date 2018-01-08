@@ -1,7 +1,7 @@
 ## Description
 
 Represents a group of entities with a specific set of components. Components are held in type specific lists. An index in the component lists belongs to the same entity. Groups are updated automatically.
-ComponentGroups are used in ComponentSystems, among others.
+ComponentGroups are used internally in ComponentSystems in combination with the Tuple attribute.
 
 ```csharp
 using UnityEngine;
