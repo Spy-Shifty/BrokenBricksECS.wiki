@@ -27,6 +27,8 @@ public class MySystem : ComponentSystem {
 ```
 
 ## Constructors
+| | |
+| --- | --- |
 | ComponentGroup | Creates a new group of given component types |
 
 ## Public Methods
