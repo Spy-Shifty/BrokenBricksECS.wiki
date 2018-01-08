@@ -31,17 +31,23 @@ public class MySystem : ComponentSystem {
 }
 ```
 
+
 ## Constructors
 | Command | Description |
 | --- | --- |
 | ComponentGroup | Creates a new group of given component types |
+
+
 
 ## Public Methods
 | Command | Description |
 | --- | --- |
 | GetComponent | Returns the ComponentArry of the specific component type |
 
+
+
 ## Events
+
 ### OnEntityAdded 
 Will be fired if an Entity was added to the group
 
