@@ -27,24 +27,33 @@ public class MySystem : ComponentSystem {
 ```
 
 ## Constructors
+| Command | Description |
 | --- | --- |
 | ComponentGroup | Creates a new group of given component types |
 
 ## Public Methods
+| Command | Description |
+| --- | --- |
 | GetComponent | Returns the ComponentArry of the specific component type |
 
 ## Events
 ### OnEntityAdded 
 Will be fired if an Entity was added to the group
+| Command | Description |
+| --- | --- |
 | SubscribeOnEntityAdded | Subscribe eventlistener to OnEntityAdded event |
 | UnsubscribeOnEntityAdded | Unsubscribe eventlistener from OnEntityAdded event |
 
 ### OnEntityRemoving 
 Will be fired if an Entity will be removed from the group
+| Command | Description |
+| --- | --- |
 | SubscribeOnEntityRemoving | Subscribe eventlistener to OnEntityRemoving event |
 | UnsubscribeOnEntityRemoving | Unsubscribe eventlistener from OnEntityRemoving event |
 
 ### OnEntityRemoving 
 Will be fired if an Entity was removed from the group
+| Command | Description |
+| --- | --- |
 | SubscribeOnEntityRemoved | Subscribe eventlistener to OnEntityRemoved event |
 | UnsubscribeOnEntityRemoved | Unsubscribe eventlistener from OnEntityRemoved event |
