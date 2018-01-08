@@ -19,6 +19,7 @@ public class MySystem : ComponentSystem {
 
     public override void OnUpdate(){
        for (int i = 0; i < transformArray.Length; i++) {
+            // both components belongs to the same entity
             Transform transform = transformArray[i].transform;
             Animator animator = animatorArray[i].animator;
         }
