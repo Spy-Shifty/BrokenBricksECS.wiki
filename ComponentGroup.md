@@ -12,12 +12,16 @@ public class MySystem : ComponentSystem {
     ComponentArray<AnimatorComponent> animatorArray;
 
     public override void OnStart(){
+        // create a new Component group which contains entities with both, TransformComponent and AnimatorComponent
         var group = new ComponentGroup(EntityManager, typeof(TransformComponent), typeof(AnimatorComponent));
+        
+        // access ComponentArrays from the group
         transformArray = group.GetComponent<TransformComponent>();
         animatorArray = group.GetComponent<AnimatorComponent>();      
     }
 
     public override void OnUpdate(){
+       // iterate through the components of the group
        for (int i = 0; i < transformArray.Length; i++) {
             // both components belongs to the same entity
             Transform transform = transformArray[i].transform;
